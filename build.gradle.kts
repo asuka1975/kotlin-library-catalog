@@ -11,7 +11,7 @@ System.getenv("VERSION")?.takeIf { it.isNotBlank() }?.let { version = it }
 // バージョンを共有するライブラリ群
 val springBoot = "4.2.1"
 val ktor = "3.6.3"
-val kotest = "6.2.7"
+val kotest = "6.3.0"
 val detekt = "1.23.8"
 val ktlint = "1.8.0"
 
