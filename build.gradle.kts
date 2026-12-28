@@ -32,7 +32,7 @@ dependencies {
         // kotlin / kotlinx-coroutines / kotlinx-serialization は Spring Boot が
         // それぞれの BOM を import しているので、そちらの管理に任せる。
         // kotlinx-datetime は Spring Boot の管理対象外なのでここで指定する。
-        api("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0")
+        api("org.jetbrains.kotlinx:kotlinx-datetime:0.9.1")
 
         // Ktor
         api("io.ktor:ktor-client-core:$ktor")
